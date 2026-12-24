@@ -112,7 +112,8 @@
     \begin{itemize}
         \item Built the back end of \textbf{CreateAI}, ASU's LLM platform: \textbf{30K MAU}, \textbf{30B+ tokens/month}, \textbf{100+ provider and in-house models} behind one multi-model routing layer with custom \textbf{RAG}.
         \item Replaced fixed Lambda/DAG workflows with a \textbf{ReAct agent runtime} (tool execution, \textbf{MCP}, multi-agent handoffs, sandboxed code execution), now running \textbf{$\sim$100K jobs/month}.
-        \item Moved small-model inference to \textbf{serverless GGML on AWS Lambda}, cutting inference cost \textbf{$\sim$60\% vs AWS Bedrock} for those models; ran multi-tenant GPU serving on ASU's \textbf{Sol cluster (Kubernetes)}.
+        \item Ran \textbf{llama.cpp (GGML)} models on \textbf{AWS Lambda} CPUs for rarely used research models, so nothing idles between requests; got past Lambda's VM restrictions and CPU compiler-flag issues to reach \textbf{10--15 tok/s} on 3--4B dense models, streamed over \textbf{SSE}.
+        \item Served multi-tenant GPU inference on ASU's \textbf{Sol cluster (Kubernetes)}.
         \item Built the serverless \textbf{multimodal ingestion and indexing} service (PDF/DOCX/slides, image, video) feeding RAG, $\sim$\textbf{15s} per typical file; trained domain \textbf{embedding models} (DeBERTa MLM) for \textbf{OpenSearch}.
     \end{itemize}
 
@@ -182,7 +183,7 @@
         \begin{itemize}
             \item 12 self-checking CUDA programs on RTX 3090: SGEMM 472 $\rightarrow$ \textbf{11,529 GFLOP/s}, FlashAttention forward 16.7 $\rightarrow$ \textbf{0.96 ms}, reduction 161 $\rightarrow$ \textbf{806 GB/s}.
         \end{itemize}
-        \item \hspace{1.5mm} \textbf{\large \href{https://blog.narain.dev/posts/synthetic-data-hackathon/}{\textcolor{blue}{Reasoning-Tuned LLM via Synthetic Data and GRPO}}} \hfill \textit{Winner, AMD Synthetic Data Hackathon}
+        \item \hspace{1.5mm} \textbf{\large \href{https://blog.narain.dev/posts/synthetic-data-hackathon/}{\textcolor{blue}{Reasoning-Tuned LLM via Synthetic Data and GRPO}}} \hfill \textit{1st Place, AMD Synthetic Data Hackathon}
         \begin{itemize}
             \item Synthetic reasoning-QA pipeline with programmatic verifiers; \textbf{Qwen3 14B} LoRA SFT, then \textbf{GRPO} with weighted rewards (correctness, JSON format, completeness).
         \end{itemize}
