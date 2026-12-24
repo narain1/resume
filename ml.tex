@@ -38,7 +38,8 @@
 
     \vspace{-1mm}
     \begin{center}\small
-        \textbf{AI/ML Infrastructure Engineer $|$ LLM Serving, Agentic Systems, GPU Inference, MLOps}
+        \textbf{ML Infrastructure Engineer $|$ LLM Serving \& Inference, GPU Kernels, Agent Platforms} \\
+        Built the back end of ASU's CreateAI LLM platform (30K MAU, 30B+ tokens/month); Hopper GEMM at 99.5\% of cuBLAS; 2 merged vLLM PRs.
     \end{center}
 
     \vspace{-3mm}
@@ -59,7 +60,7 @@
     \begin{tabular} {p{0.25\textwidth} p{0.20\textwidth} p{0.20\textwidth} p{0.20\textwidth}}
         \raggedright\href{https://www.linkedin.com/in/narainp}{\textcolor{blue}{Linkedin}} &
         \href{https://github.com/narain1}{\textcolor{blue}{Github}} &
-        \href{https://about.narain.dev/}{\textcolor{blue}{Portfolio}} &
+        \href{https://narain.dev/}{\textcolor{blue}{narain.dev}} &
         \raggedright\href{mailto:narain13579@gmail.com}{\textcolor{blue}{narain13579@gmail.com}}
     \end{tabular}
     \end{center}
@@ -83,13 +84,13 @@
 % \vspace{0.5mm}
 \begin{flushleft}
 		%\rule{0.5cm}{1pt}
-    {\Large \textbf {SKILLS AND CERTIFICATIONS}}
+    {\Large \textbf {SKILLS}}
 
         % \vspace{1mm}
-            \hspace{0.5cm}  \textbf{Programming \& Systems:} Python, C/C++, CUDA, Triton, SQL, Kubernetes, Terraform, Docker. \\
-            \hspace{0.5cm}  \textbf{LLM Systems:} vLLM, SGLang, GGML, DeepSpeed, LoRA, SFT, GRPO/RLHF, RAG. \\
-            \hspace{0.5cm}  \textbf{Agentic AI \& Evals:} ReAct, MCP, Composio, DAG Workflows, Tool Use, Langfuse, lm-eval-harness, Agentic Evaluation. \\
-            \hspace{0.5cm}  \textbf{ML \& Cloud:} PyTorch, Computer Vision, NLP, Model Optimization, A/B Testing, AWS, GCP, Azure, OpenSearch, MLflow. \\
+            \hspace{0.5cm}  \textbf{GPU \& Systems:} CUDA, inline PTX, Triton, Hopper WGMMA/TMA, Nsight Compute, C/C++, Rust (PyO3), Python. \\
+            \hspace{0.5cm}  \textbf{LLM Serving \& Training:} vLLM, SGLang, MLX, GGML, CUDA graphs, tensor parallelism, LoRA/QLoRA, AWQ, SFT, GRPO. \\
+            \hspace{0.5cm}  \textbf{Agents \& Retrieval:} ReAct agent runtime, MCP, tool use, sandboxed code execution, RAG, OpenSearch, multi-model routing. \\
+            \hspace{0.5cm}  \textbf{Platform:} AWS (Lambda), Kubernetes, Slurm, Terraform, Docker, MLflow, PyTorch. \\
             % \hspace{0.5cm}  \textbf{Systems \& Architectures:} Distributed Systems, Embedded systems, GPU. \\
             % \hspace{0.5cm}  \textbf{Relavent Cou:} Embeddings/LLM Alignment, Multimodal Embeddings, 3D Perception.
 
@@ -109,52 +110,41 @@
     \vspace{1.5mm}
     \hspace{1.5mm} \textbf{\large MLOps Engineer, ASU Enterprise Technology},   Tempe, USA \hfill \textit{\large Jan '24 $-$ Present}	\\
     \begin{itemize}
-        \item Built \textbf{CreateAI}, an agentic LLM platform serving \textbf{30K MAU} and \textbf{30B+ tokens/month} across \textbf{100+ provider/in-house models} with multi-model routing, custom \textbf{RAG}, semantic caching, and hallucination defense.
-        \item Architected \textbf{Agentic Workflows}, upgrading query Lambda/DAG workflows to a \textbf{ReAct agent runtime} powering \textbf{$\sim$100K jobs/month} with tool execution, \textbf{MCP}/Composio, multi-agent handoffs, sandboxed code execution, asset handling, and agentic history.
-        \item Built LLM serving infrastructure on ASU's \textbf{SOL Cluster with Kubernetes}, enabling dynamic GPU resource scaling for multi-tenant inference workloads.
-        \item Deployed \textbf{serverless LLM inference on AWS Lambda using GGML}, reducing inference cost by \textbf{60\% vs AWS Bedrock} while enabling custom-model deployment at scale.
-        \item Trained domain-specific \textbf{embedding models} via MLM pretraining on \textbf{DeBERTa}/\textbf{OpenSearch}; extended RAG to a \textbf{serverless multimodal indexing system} for text/video/image QA, processing typical files in $\sim$15s avg with robust DOCX/PDF extraction edge cases.
+        \item Built the back end of \textbf{CreateAI}, ASU's LLM platform: \textbf{30K MAU}, \textbf{30B+ tokens/month}, \textbf{100+ provider and in-house models} behind one multi-model routing layer with custom \textbf{RAG}.
+        \item Replaced fixed Lambda/DAG workflows with a \textbf{ReAct agent runtime} (tool execution, \textbf{MCP}, multi-agent handoffs, sandboxed code execution), now running \textbf{$\sim$100K jobs/month}.
+        \item Moved small-model inference to \textbf{serverless GGML on AWS Lambda}, cutting inference cost \textbf{$\sim$60\% vs AWS Bedrock} for those models; ran multi-tenant GPU serving on ASU's \textbf{Sol cluster (Kubernetes)}.
+        \item Built the serverless \textbf{multimodal ingestion and indexing} service (PDF/DOCX/slides, image, video) feeding RAG, $\sim$\textbf{15s} per typical file; trained domain \textbf{embedding models} (DeBERTa MLM) for \textbf{OpenSearch}.
     \end{itemize}
 
     \vspace{0.5mm}
     \hspace{1.5mm} \textbf{\large Software Engineer \textendash{} ML, Fidelity Investments},  Chennai, India \hfill \textit{\large Apr '22 $-$ Jul '23}	\\
     \begin{itemize}
-        \item Deployed \textbf{BLOOM} and \textbf{Flan-T5} in production on \textbf{4$\times$ A100 GPUs} with \textbf{tensor/model parallelism}, sustaining \textbf{40 tokens/sec at 8 concurrent requests} for low-latency LLM inference.
-        \item Built a \textbf{low-touch model deployment pipeline} on \textbf{AWS}, cutting adoption time from \textbf{3 months to 2 weeks} \textendash{} shipped \textbf{15 models to production in the first quarter} post-release.
-        \item Designed end-to-end \textbf{MLOps and CI/CD self-service} pipelines for LLM inference, reducing deployment turnaround by \textbf{40\%}.
-        \item Engineered \textbf{online feature stores} for real-time inference and optimized \textbf{batch inferencing} at scale, including \textbf{Document Layout Models}.
+        \item Served \textbf{BLOOM} and \textbf{Flan-T5} in production on \textbf{4$\times$ A100} with \textbf{tensor/model parallelism}: \textbf{40 tokens/sec at 8 concurrent requests}.
+        \item Built a self-service \textbf{model deployment pipeline} on \textbf{AWS} that cut onboarding from \textbf{3 months to 2 weeks}; \textbf{15 models} reached production in its first quarter.
+        \item Built \textbf{online feature stores} for real-time inference and \textbf{batch inference} jobs, including document layout models.
     \end{itemize}
 
     \vspace{0.5mm}
     \hspace{1.5mm} \textbf{\large AI Researcher, QPIAI Technologies},  Bangalore, India \hfill \textit{\large May '21 $-$ Apr '22}	\\
     \begin{itemize}
-        \item Built a scalable \textbf{CV/NLP inference platform} across multiple machines with queue-based scheduling, dynamic batching, online inference, and batch jobs for edge and server workloads.
-        \item Led \textbf{hardware/software co-design} and multi-GPU training/inference optimizations to maximize throughput on target accelerators.
-        \item Built a \textbf{Graph Convolutional Network} for circuit-layout similarity matching and an \textbf{AI-driven extraction tool} that parsed engineering documents into graph representations for downstream retrieval.
+        \item Built a multi-machine \textbf{CV/NLP inference platform} with queue-based scheduling and \textbf{dynamic batching} for online and batch workloads.
+        \item Built a line-segment detector that parses circuit diagrams into graphs, and a \textbf{graph convolutional network} for circuit-layout similarity search.
     \end{itemize}
 
     \vspace{0.5mm}
     \hspace{1.5mm} \textbf{\large Data Analyst, Thoughtware Analytics},  Bangalore, India \hfill \textit{\large Jan '20 $-$ May '21}	\\
     \begin{itemize}
-        \item Built \textbf{Computer Vision} systems for manufacturing QA and \textbf{Demand Forecasting} models for supply-chain clients, driving waste reduction and logistics optimization.
+        \item Built \textbf{computer vision} QA for manufacturing and \textbf{demand forecasting} models for supply-chain clients.
     \end{itemize}
 
     \vspace{1.0mm}
     \hspace{1.5mm} \textbf{\large Open Source Contributions}
     \begin{itemize}
-        \item Contributed to \textbf{PyTorch} autograd kernels, \textbf{Kornia} GPU image decoding, \textbf{SGLang} inference configuration docs, and \textbf{vLLM} LoRA support for Apple \textbf{MLX} runtime.
+        \item \textbf{vLLM (vllm-metal, MLX backend):} LoRA adapter serving and QLoRA on AWQ 4-bit bases; 2 merged PRs, $\sim$2.9K lines incl. tests (\href{https://github.com/vllm-project/vllm-metal/pull/351}{\textcolor{blue}{\#351}}, \href{https://github.com/vllm-project/vllm-metal/pull/470}{\textcolor{blue}{\#470}}).
+        \item \textbf{SGLang:} fix for a prefill CUDA-graph memory leak on recapture (reference cycle), +20 MiB vs +476 MiB over 4 recaptures on L4 (\href{https://github.com/sgl-project/sglang/pull/55644}{\textcolor{blue}{\#55644}}, open); merged Mistral cookbook recipes. \textbf{PyTorch:} landed \texttt{count\_nonzero} autograd fix (\href{https://github.com/pytorch/pytorch/pull/50866}{\textcolor{blue}{\#50866}}).
     \end{itemize}
 \end{flushleft}
 
-
-\vspace{0.5mm}
-\begin{flushleft}
-    {\Large \textbf{PUBLICATIONS}}
-    \vspace{0.5mm}
-    \begin{itemize}
-        \item \textbf{Large Language Model Inference Optimizations} \hfill \textit{DISML 2024}
-    \end{itemize}
-\end{flushleft}
 
 
 \begin{flushleft}
@@ -179,18 +169,26 @@
         %     \item Integrated \textbf{constant folding} and additional compiler optimizations to enhance runtime efficiency, benchmarking against \textbf{Numba}.
         % \end{itemize}
 
-        \item \hspace{1.5mm} \textbf{\large \href{https://blog.narain.dev/posts/synthetic-data-hackathon/}{\textcolor{blue}{Reasoning-Tuned LLM via Synthetic Data and GRPO}}} \hfill \textit{Winner, AMD Synthetic Data Hackathon}
-
-        \vspace{0.25mm}
+        \item \hspace{1.5mm} \textbf{\large \href{https://github.com/narain1/tinygrad-hopper-wgmma}{\textcolor{blue}{Hopper BF16 GEMM in tinygrad}}} \hfill \textit{H200, 2026}
         \begin{itemize}
-            \item Built a multi-stage \textbf{synthetic data generation pipeline} producing JSON-formatted reasoning QA pairs for logic-puzzle tasks via structured relationship sampling, entity assignment, and bidirectional validation.
-            \item Fine-tuned \textbf{Qwen3 14B} with \textbf{LoRA + SFT}, then post-trained with \textbf{GRPO} using weighted multi-component rewards (correctness, JSON format compliance, completeness) to improve reasoning-chain quality.
-            \item Engineered the end-to-end \textbf{RL training environment} \textendash{} sampling synthetic problems, running rollouts, and applying programmatic verifiers as reward signal for sample-efficient training.
+            \item Added an \texttt{Ops.WGMMA} UOp and \texttt{sm\_90a} target to tinygrad; built TMA loads/stores, mbarrier pipelines, warp specialization, persistent scheduling and clusters as UOps.
+            \item \textbf{97.9\% of cuBLAS at N=4096, 99.5\% at N=8192} (Nsight Compute, from 6\% for stock tinygrad); 56/56 poisoned-output checks vs cuBLAS; one-command Modal repro.
         \end{itemize}
-        \item \hspace{1.5mm} \textbf{\large Compiler System for Graph Optimization and Op-Fusion for Deep Learning}
-        \vspace{0.25mm}
+        \item \hspace{1.5mm} \textbf{\large \href{https://github.com/narain1/llama2-cuda}{\textcolor{blue}{LLM Inference Engine in CUDA + Inline PTX}}} \hfill \textit{RTX 3090, 2026}
         \begin{itemize}
-            \item Engineered a graph-optimization compiler for mobile backends using \textbf{TVM} and \textbf{TASO}; wrote \textbf{ARM NEON} SIMD and custom \textbf{CUDA} kernels (\textbf{Jetson Orin}) with measurable speedups over OpenCV C++.
+            \item Zero-dependency TinyLlama-1.1B (GQA, fp16) engine: \textbf{305 tok/s} batch-1 decode, $\sim$670 GB/s (\textbf{72\% of peak bandwidth}); max rel.\ error 9.4e-7 vs an fp32 NumPy forward.
+        \end{itemize}
+        \item \hspace{1.5mm} \textbf{\large \href{https://github.com/narain1/hpc}{\textcolor{blue}{GPU/CPU Kernel Suite}}} \hfill \textit{CUDA, Triton, AVX2/AMX}
+        \begin{itemize}
+            \item 12 self-checking CUDA programs on RTX 3090: SGEMM 472 $\rightarrow$ \textbf{11,529 GFLOP/s}, FlashAttention forward 16.7 $\rightarrow$ \textbf{0.96 ms}, reduction 161 $\rightarrow$ \textbf{806 GB/s}.
+        \end{itemize}
+        \item \hspace{1.5mm} \textbf{\large \href{https://blog.narain.dev/posts/synthetic-data-hackathon/}{\textcolor{blue}{Reasoning-Tuned LLM via Synthetic Data and GRPO}}} \hfill \textit{Winner, AMD Synthetic Data Hackathon}
+        \begin{itemize}
+            \item Synthetic reasoning-QA pipeline with programmatic verifiers; \textbf{Qwen3 14B} LoRA SFT, then \textbf{GRPO} with weighted rewards (correctness, JSON format, completeness).
+        \end{itemize}
+        \item \hspace{1.5mm} \textbf{\large \href{https://pypi.org/project/pydoccraft/}{\textcolor{blue}{pydoccraft}}} \hfill \textit{Rust + Python, PyPI}
+        \begin{itemize}
+            \item Apache-2.0 Rust/PyO3 library for PDF/DOCX/PPTX extraction and rendering, released on PyPI with CI wheels; warm PDF page render 1.12--2.86$\times$ faster than PyMuPDF.
         \end{itemize}
 
 
