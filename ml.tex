@@ -39,7 +39,7 @@
     \vspace{-1mm}
     \begin{center}\small
         \textbf{ML Infrastructure Engineer $|$ LLM Serving \& Inference, GPU Kernels, Agent Platforms} \\
-        Built the back end of ASU's CreateAI LLM platform (30K MAU, 30B+ tokens/month); Hopper GEMM at 99.5\% of cuBLAS; 2 merged vLLM PRs.
+        Built the back end of ASU's CreateAI LLM platform (30K MAU, 1T+ tokens routed); Hopper GEMM at 99.5\% of cuBLAS; 2 merged vLLM PRs.
     \end{center}
 
     \vspace{-3mm}
@@ -110,7 +110,7 @@
     \vspace{1.5mm}
     \hspace{1.5mm} \textbf{\large MLOps Engineer, ASU Enterprise Technology},   Tempe, USA \hfill \textit{\large Jan '24 $-$ Present}	\\
     \begin{itemize}
-        \item Built the back end of \textbf{CreateAI}, ASU's LLM platform: \textbf{30K MAU}, \textbf{30B+ tokens/month}, \textbf{100+ provider and in-house models} behind one multi-model routing layer with custom \textbf{RAG}.
+        \item Built the back end of \textbf{CreateAI}, ASU's LLM platform: \textbf{30K MAU}, \textbf{1T+ tokens routed}, \textbf{100+ provider and in-house models} behind one multi-model routing layer with custom \textbf{RAG}.
         \item Replaced fixed Lambda/DAG workflows with a \textbf{ReAct agent runtime} (tool execution, \textbf{MCP}, multi-agent handoffs, sandboxed code execution), now running \textbf{$\sim$100K jobs/month}.
         \item Ran \textbf{llama.cpp (GGML)} models on \textbf{AWS Lambda} CPUs for rarely used research models, so nothing idles between requests; got past Lambda's VM restrictions and CPU compiler-flag issues to reach \textbf{10--15 tok/s} on 3--4B dense models, streamed over \textbf{SSE}.
         \item Served multi-tenant GPU inference on ASU's \textbf{Sol cluster (Kubernetes)}.
